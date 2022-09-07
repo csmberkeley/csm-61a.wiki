@@ -1,30 +1,31 @@
 ## Pre-composition
-Before you write the worksheet, you must review past semester's work (refer to the most recent semesters, `su22`, `sp22`, `fa21`, and go back further if needed)
-- Review those previous semester's worksheets. 
-    - In some cases, topics were covered on different dates and in different combinations. You'll have to review 
+Before you write the worksheet, you must review the past semester's work (refer to the most recent semesters, `su22`, `sp22`, `fa21`, and go back further if needed)
+- Review those previous semesters' worksheets. 
+    - In some cases, topics were covered on different dates and combinations. You'll have to review 
 - Review stale branches and unmerged pull requests from previous semesters for possible improvements not reflected in `master`.*
 - Review the issues.  
 
 # Note: It is strongly suggested to use Github Desktop for everything Git-related for this repo
 
 ## Drafting
-- Create a branch to store all of work for the current worksheet.
-    - In Git Bash: `git checkout -b fa22/mentor[worksheet #]` (ex. `fa22/mentor02`)
-    - In Github Desktop: Click on `Current branch` and select `New branch`
+- Create a branch to store the current worksheet's work.
+    - In GitHub Desktop: Click on `Current branch` and select `New branch`
+    - Name the branch `[fa22] mentorXX` (ex. `[fa22] mentor03`)
     - There should be a new popup with the button `Publish Branch`, click on that
     - There should be a new popup in the same place with `Create Pull Request`
         - Once you have made some changes you can click on that button and open a pull request of the same name. 
 - A general rule to follow: No commit is too small.
-    - As you go one and create changes, please commit them along with descriptive commite messages
+    - As you go one and create changes, please commit them along with descriptive commit messages
     - [Example](https://github.com/csmberkeley/csm-61a/commit/b7a4ee059985c6cd8d298d9755f1905cd6a090b3)
-- For stying and formatting your questions please refer to STYLE.MD
+    - You can push your commits via Git Bash, but it is much easier with GitHub Desktop, where you can see all of your revisions and the files you modified in one place, and from there you can choose what you want to commit and with what message
+- For styling and formatting your questions please refer to STYLE.MD
 
 ## Worksheet review
 - See WORKSHEET_REVIEW.md. 
 
 ## Finalization
 - Make the worksheets, and place them in your semester's folder in `src`. 
-- Do not delete the branch at this point. 
+- DO NOT delete the branch at this point. 
 
 ## Post-section feedback
 - Collect feedback from mentors through a Google form.
