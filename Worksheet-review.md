@@ -6,15 +6,15 @@ First, please go to the PR for the worksheet you are reviewing. In the "conversa
 ## Reviewing the worksheet
 First, please read the following points that we will ask you to comment on during the review process.
 
-1. Approximately how long did each problem take you? (The relative length is what we care about here.)
-2. Were there any problem statements that could use clarification or simplification? Wrong doctests, skeleton etc.? Was anything even a bit confusing? Any incorrect formatting? 
-3. Did the problems work well together? Was there a variety of difficulty levels available? 
-4. What was the best problem on the worksheet? (Why?)
-5. What was a problem that you didn't like as much? (Why?)
+1. Approximately how long did each problem take you? (The relative length is what we care about here, I don't care how fast you actually are.)
+2. Minor errors: Are there any formatting issues or typos? Is there sufficient space for solutions and scratch work? Are answer blanks long enough? Does anything look weird? 
+3. Problematic problems: Were there any problem statements/explanations that could use clarification or simplification? Any wrong doctests, skeleton etc.? Was anything even a bit confusing? 
+3. Worksheet design: Did the problems work well together? Was there a variety of difficulty levels available? 
+4. What were the best and worst problems on the worksheet? (Why?)
 6. (Highly optional) What might be a good problem to include on this sheet? 
 7. Anything else? 
 
-Then, complete the worksheet from start to finish in a focused setting. Look through the attached solutions and meta as well. At last, write your review of the worksheet according to the template. 
+Then, complete the worksheet from start to finish in a focused setting. Look through the attached solutions and meta as well. Finally, write your review of the worksheet, solutions, and guide according to the template. 
 
 **Note: none of these review points are mandatory. They are simply recommended. Please feel free to ignore the template if there are any irrelevant points or if there is something you feel is more important. **
 
@@ -25,18 +25,18 @@ When you're done reviewing the worksheet, go to the PR for the worksheet. In the
 
 ## Markdown template
 
-Here's a copy-pasteable markdown template for your review: 
+Here's a copy-pastable markdown template for your review: 
 
 ```
-## Approximately how long did each problem take you? (The relative length is what we care about here.)
+## Approximately how long did each problem take you? (The relative length is what we care about here, I don't care how fast you actually are.)
 
-## Were there any problem statements that could use clarification or simplification? Wrong doctests, skeleton etc.? Was anything even a bit confusing? Any incorrect formatting? 
+## Minor errors: Are there any formatting issues or typos? Is there sufficient space for solutions and scratch work? Are answer blanks long enough? Does anything look weird? 
 
-## Did the problems work well together? Was there a variety of difficulty levels available? 
+## Problematic problems: Were there any problem statements/explanations that could use clarification or simplification? Any wrong doctests, skeleton etc.? Was anything even a bit confusing? 
 
-## What was the best problem on the worksheet? (Why?)
+## Worksheet design: Did the problems work well together? Was there a variety of difficulty levels available? 
 
-## What was a problem that you didn't like as much? (Why?)
+## What were the best and worst problems on the worksheet? (Why?)
 
 ## (Highly optional) What might be a good problem to include on this sheet? 
 
