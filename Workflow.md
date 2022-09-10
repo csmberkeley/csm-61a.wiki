@@ -1,11 +1,18 @@
 ## Calendar
 The lifetime of a CSM worksheet is two weeks long:
-- Week `n` Monday: Sections begin to teach mentor`n` to students, and the worksheet is publicly released. 
-- Week `n - 1` Friday: All slides and other materials are completed. 
-- Week `n - 1` Monday: The worksheet is finalized and presented to senior mentors. It is now up to the course coordinators to handle final distribution of the worksheet. 
+- Week `n - 2` Monday: Worksheet draft is started.
+- Week `n - 2` Friday: Worksheet draft is finalized and is presented to reviewers for review.
+- Week `n - 1` Monday: The worksheet is finalized and presented to senior mentors. It is now up to the course coordinators to handle final distribution of the worksheet.
+- Week `n - 1` Friday: All slides and other materials are completed.
 - Week `n - 1` Sunday (end of day): Worksheet review is due from the reviewers. 
-- Week `n - 2` Friday: Worksheet draft is finalized and is presented to reviewers for review. 
-- Week `n - 2` Monday: Worksheet draft is started. 
+- Week `n` Monday: Sections begin to teach mentor`n` to students, and the worksheet is publicly released. 
+
+
+
+
+
+
+
 
 ## Pre-composition
 Before you write the worksheet, you must review the past semester's work (refer to the most recent semesters, `su22`, `sp22`, `fa21`, and go back further if needed)
