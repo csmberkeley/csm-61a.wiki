@@ -1,3 +1,12 @@
+## Calendar
+The lifetime of a CSM worksheet is two weeks long:
+- Week `n` Monday: Sections begin to teach mentor`n` to students, and the worksheet is publicly released. 
+- Week `n - 1` Friday: All slides and other materials are completed. 
+- Week `n - 1` Monday: The worksheet is finalized and presented to senior mentors. It is now up to the course coordinators to handle final distribution of the worksheet. 
+- Week `n - 1` Sunday (end of day): Worksheet review is due from the reviewers. 
+- Week `n - 2` Friday: Worksheet draft is finalized and is presented to reviewers for review. 
+- Week `n - 2` Monday: Worksheet draft is started. 
+
 ## Pre-composition
 Before you write the worksheet, you must review the past semester's work (refer to the most recent semesters, `su22`, `sp22`, `fa21`, and go back further if needed)
 - Review those previous semesters' worksheets. 
@@ -5,33 +14,49 @@ Before you write the worksheet, you must review the past semester's work (refer 
 - Review stale branches and unmerged pull requests from previous semesters for possible improvements not reflected in `master`.
 - Review the issues.  
 
-# Note: It is strongly suggested to use Github Desktop for everything Git-related for this repo
+**Note: It is strongly suggested to use Github Desktop for everything Git-related for this repo**
 
 ## Drafting
 - Create a branch to store the current worksheet's work.
     - In GitHub Desktop: Click on `Current branch` and select `New branch`
-    - Name the branch `[fa22] mentorXX` (ex. `[fa22] mentor03`)
-    - There should be a new popup with the button `Publish Branch`, click on that
+    - Name the branch `fa22/mentorXX` (ex. `[fa22] mentor03`). The week number of the worksheet should correspond to the week number of the course when the worksheet is taught. That is, if students see "Week 2" on their worksheet in CSM section, they should also see "Week 2" on the CS 61A website at the same time. 
+    - There should be a new popup with the button `Publish Branch`, click on that.
     - There should be a new popup in the same place with `Create Pull Request`
         - Once you have made some changes you can click on that button and open a pull request of the same name. 
 - A general rule to follow: No commit is too small.
     - As you go one and create changes, please commit them along with descriptive commit messages
     - [Example](https://github.com/csmberkeley/csm-61a/commit/b7a4ee059985c6cd8d298d9755f1905cd6a090b3)
     - You can push your commits via Git Bash, but it is much easier with GitHub Desktop, where you can see all of your revisions and the files you modified in one place, and from there you can choose what you want to commit and with what message
-- For styling and formatting your questions please refer to STYLE.MD
+- For styling and formatting the worksheet please refer to the style guide. 
+- For guidance on how to write a good worksheet, please refer to the worksheet content guide. 
 
 ## Worksheet review
-- See WORKSHEET_REVIEW.md. 
+When the draft of the worksheet is done, attach PDF copies of the worksheet, solutions, and meta to the pull request in a comment. 
+
+![image](https://user-images.githubusercontent.com/54076045/189503521-a2245870-4d74-47e9-871d-2af76d34fbde.png)
+
+Then add the reviewers to the PR. 
+
+![image](https://user-images.githubusercontent.com/54076045/189503571-223efde9-471d-415b-a816-1d0e49825afb.png)
+
+Finally, send a message to the reviewers requesting their review and spelling out the due date. Here's a possible message template: 
+
+> Hi, [REVIEWER], I just requested your review on the worksheet for week [WEEK NUM]. You can find the PR here: [PR URL]. Please review the worksheet _by EOD Sunday_ according to these instructions: https://github.com/csmberkeley/csm-61a/wiki/Worksheet-review. Let me know if you have any questions and thanks for all your help with this!
 
 ## Finalization
+- After receiving the review, make any last changes to the worksheet before presentation to the SMs. 
 - Make the worksheets, and place them in your semester's folder in `src`. 
+- Merge the branch into main. 
+- Upload the worksheets to the content Google Drive folder. 
 - DO NOT delete the branch at this point. 
 
 ## Post-section feedback
 - Collect feedback from mentors through a Google form.
-    - Write a new issue detailing these fixes. For each problem you critique, mention the canonical name of the problem (the name of the question file in `topics`). For example: `funky-funcs`.
+    - Write a new issue detailing these fixes. Title the issue "[fa22] mentorxx (TOPIC)" (e.g. "[fa22] mentor03 (Environment Diagrams and Higher Order Functions)"). 
+    - For each problem you critique, mention the canonical name of the problem (the name of the question file in `topics`). For example: `funky-funcs`. This improves searchability. 
     - If you have the bandwidth, you can fix particularly egregious problems at this point. However, under no circumstances should you change the final worksheet PDFs in the semester's folder. We're not here to rewrite history. 
 - Close or merge all pull requests used for the worksheet, and then delete the branch. 
+- Close any issues relating to the worksheet that are no longer relevant. 
 
 ## End of semester
 Some previous semesters did not maintain this repository as well as they could have. We're going to do a better job of that. At the end of the semester, all pull requests should be closed or merged, and all branches should be deleted. Additionally, all irrelevant issues should be closed. 
