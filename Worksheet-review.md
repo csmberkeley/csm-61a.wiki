@@ -8,8 +8,8 @@ First, please read the following points that we will ask you to comment on durin
 
 1. Approximately how long did each problem take you? (The relative length is what we care about here, I don't care how fast you actually are.)
 2. Minor errors: Are there any formatting issues or typos? Is there sufficient space for solutions and scratch work? Are answer blanks long enough? Does anything look weird? 
-3. Problematic problems: Were there any problem statements/explanations that could use clarification or simplification? Any wrong doctests, skeleton etc.? Was anything even a bit confusing? 
-3. Worksheet design: Did the problems work well together? Was there a variety of difficulty levels available? Is the number of problems acceptable? 
+3. Problematic problems: Were there any problem statements/explanations that could use clarification or simplification? Any wrong doctests, skeletons, or solutions? Was anything even a bit confusing? 
+3. Worksheet design: Did the problems work well together? Is the number of problems acceptable? Was there a variety of difficulty levels available? Were the problems listed in order of difficulty? 
 4. What were the best and worst problems on the worksheet? (Why?)
 6. (Highly optional) What might be a good problem to include on this sheet? 
 7. Anything else? 
@@ -32,9 +32,9 @@ Here's a copy-pastable markdown template for your review:
 
 ## Minor errors: Are there any formatting issues or typos? Is there sufficient space for solutions and scratch work? Are answer blanks long enough? Does anything look weird? 
 
-## Problematic problems: Were there any problem statements/explanations that could use clarification or simplification? Any wrong doctests, skeleton etc.? Was anything even a bit confusing? 
+## Problematic problems: Were there any problem statements/explanations that could use clarification or simplification? Any wrong doctests, skeletons, or solutions? Was anything even a bit confusing? 
 
-## Worksheet design: Did the problems work well together? Was there a variety of difficulty levels available? Is the number of problems acceptable? 
+## Worksheet design: Did the problems work well together? Is the number of problems acceptable? Was there a variety of difficulty levels available? Were the problems listed in order of difficulty? 
 
 ## What were the best and worst problems on the worksheet? (Why?)
 
