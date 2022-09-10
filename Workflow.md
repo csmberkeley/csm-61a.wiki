@@ -2,7 +2,7 @@
 Before you write the worksheet, you must review the past semester's work (refer to the most recent semesters, `su22`, `sp22`, `fa21`, and go back further if needed)
 - Review those previous semesters' worksheets. 
     - In some cases, topics were covered on different dates and combinations. You'll have to review 
-- Review stale branches and unmerged pull requests from previous semesters for possible improvements not reflected in `master`.*
+- Review stale branches and unmerged pull requests from previous semesters for possible improvements not reflected in `master`.
 - Review the issues.  
 
 # Note: It is strongly suggested to use Github Desktop for everything Git-related for this repo
@@ -33,6 +33,5 @@ Before you write the worksheet, you must review the past semester's work (refer 
     - If you have the bandwidth, you can fix particularly egregious problems at this point. However, under no circumstances should you change the final worksheet PDFs in the semester's folder. We're not here to rewrite history. 
 - Close or merge all pull requests used for the worksheet, and then delete the branch. 
 
-## *End of semester
-Some previous semesters did not maintain this repository as well as they could have. We're going to do a better job of that. 
-- At the end of the semester, all pull requests should be closed or merged, and all branches should be deleted. 
+## End of semester
+Some previous semesters did not maintain this repository as well as they could have. We're going to do a better job of that. At the end of the semester, all pull requests should be closed or merged, and all branches should be deleted. Additionally, all irrelevant issues should be closed. 
