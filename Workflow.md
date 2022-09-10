@@ -43,7 +43,7 @@ When the draft of the worksheet is done, attach PDF copies of the worksheet, sol
 
 ![image](https://user-images.githubusercontent.com/54076045/189503521-a2245870-4d74-47e9-871d-2af76d34fbde.png)
 
-Then add the reviewers to the PR. 
+Then add the reviewers to the PR [This will be updated to reflect who should be reviewing the worksheet]. 
 
 ![image](https://user-images.githubusercontent.com/54076045/189503571-223efde9-471d-415b-a816-1d0e49825afb.png)
 
