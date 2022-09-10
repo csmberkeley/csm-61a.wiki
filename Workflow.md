@@ -11,23 +11,24 @@ The lifetime of a CSM worksheet is two weeks long:
 Before you write the worksheet, you must review the past semester's work (refer to the most recent semesters, `su22`, `sp22`, `fa21`, and go back further if needed)
 - Review those previous semesters' worksheets. 
     - In some cases, topics were covered on different dates and combinations. You'll have to review 
-- Review stale branches and unmerged pull requests from previous semesters for possible improvements not reflected in `master`.
-- Review the issues.  
+- Review stale branches and unmerged pull requests from previous semesters for possible improvements not reflected in `main`.
+- Review any issues relating to this worksheet's content (note that week numbers may have changed from semester to semester). 
 
-**Note: It is strongly suggested to use Github Desktop for everything Git-related for this repo**
+**Note: We strongly suggest you use Github Desktop for everything Git-related for this repo**
 
 ## Drafting
 - Create a branch to store the current worksheet's work.
     - In GitHub Desktop: Click on `Current branch` and select `New branch`
-    - Name the branch `fa22/mentorXX` (ex. `[fa22] mentor03`). The week number of the worksheet should correspond to the week number of the course when the worksheet is taught. That is, if students see "Week 2" on their worksheet in CSM section, they should also see "Week 2" on the CS 61A website at the same time. 
+    - Name the branch `fa22/mentorXX` (ex. `fa22/mentor03`). The week number of the worksheet should correspond to the week number of the course when the worksheet is taught. That is, if students see "Week 2" on their worksheet in CSM section, they should also see "Week 2" on the CS 61A website at the same time. 
     - There should be a new popup with the button `Publish Branch`, click on that.
     - There should be a new popup in the same place with `Create Pull Request`
-        - Once you have made some changes you can click on that button and open a pull request of the same name. 
+        - Once you have made some changes you can click on that button and open a pull request entitled `[fa22] mentorXX`
+        - Please add the `worksheet` label to the PR. 
 - A general rule to follow: No commit is too small.
     - As you go one and create changes, please commit them along with descriptive commit messages
     - [Example](https://github.com/csmberkeley/csm-61a/commit/b7a4ee059985c6cd8d298d9755f1905cd6a090b3)
     - You can push your commits via Git Bash, but it is much easier with GitHub Desktop, where you can see all of your revisions and the files you modified in one place, and from there you can choose what you want to commit and with what message
-- For styling and formatting the worksheet please refer to the style guide. 
+- For styling and formatting the worksheet, please refer to the style guide. 
 - For guidance on how to write a good worksheet, please refer to the worksheet content guide. 
 
 ## Worksheet review
@@ -52,7 +53,7 @@ Finally, send a message to the reviewers requesting their review and spelling ou
 
 ## Post-section feedback
 - Collect feedback from mentors through a Google form.
-    - Write a new issue detailing these fixes. Title the issue "[fa22] mentorxx (TOPIC)" (e.g. "[fa22] mentor03 (Environment Diagrams and Higher Order Functions)"). 
+    - Write a new issue detailing these fixes. Title the issue "[fa22] mentorxx (TOPIC)" (e.g. "[fa22] mentor03 (Environment Diagrams and Higher Order Functions)"). Add the `worksheet fixes` label. 
     - For each problem you critique, mention the canonical name of the problem (the name of the question file in `topics`). For example: `funky-funcs`. This improves searchability. 
     - If you have the bandwidth, you can fix particularly egregious problems at this point. However, under no circumstances should you change the final worksheet PDFs in the semester's folder. We're not here to rewrite history. 
 - Close or merge all pull requests used for the worksheet, and then delete the branch. 
