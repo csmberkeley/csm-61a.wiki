@@ -173,3 +173,5 @@ A single question may have both kinds of `questionmeta`.
     Use *which* for non-restrictive clauses that add additional information. Typically, a comma precedes *which*.
 
     >`fact`, which takes a single argument `n`, is defined below.
+
+Major Contributors: Gabe Classon
