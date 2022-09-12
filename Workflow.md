@@ -34,7 +34,7 @@ Before you write the worksheet, you must review the past semester's work (refer 
 - A general rule to follow: No commit is too small.
     - As you go one and create changes, please commit them along with descriptive commit messages
     - [Good Example](https://github.com/csmberkeley/csm-61a/commit/b7a4ee059985c6cd8d298d9755f1905cd6a090b3)
-    - [Bad Example](https://github.com/adit-bala/yield_paths-visualizer/commit/1fe4e695f54c13687a41e802147f73a045c5f19e)
+    - [Bad Example](https://github.com/adit-bala/yield_paths-visualizer/commit/1fe4e695f54c13687a41e802147f73a045c5f19e) (Note this example has nothing to do with CSM, but shows what you should not be doing)
     - You can push your commits via Git Bash, but it is much easier with GitHub Desktop, where you can see all of your revisions and the files you modified in one place, and from there you can choose what you want to commit and with what message
 - For styling and formatting the worksheet, please refer to the style guide. 
 - For guidance on how to write a good worksheet, please refer to the worksheet content guide. 
