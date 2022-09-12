@@ -69,3 +69,5 @@ Finally, send a message to the reviewers requesting their review and spelling ou
 
 ## End of semester
 Some previous semesters did not maintain this repository as well as they could have. We're going to do a better job of that. At the end of the semester, all pull requests should be closed or merged, and all branches should be deleted. Additionally, all irrelevant issues should be closed. 
+
+Major Contributors: Aditya Balasubramanian and Gabe Classon
