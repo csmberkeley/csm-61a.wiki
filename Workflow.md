@@ -7,17 +7,9 @@ The lifetime of a CSM worksheet is two weeks long:
 - Week `n - 1` Friday: All slides and other materials are completed.
 - Week `n` Monday: Sections begin to teach mentor `n` to students, and the worksheet is publicly released. 
 
-
-
-
-
-
-
-
 ## Pre-composition
 Before you write the worksheet, you must review the past semester's work (refer to the most recent semesters, `su22`, `sp22`, `fa21`, and go back further if needed)
-- Review those previous semesters' worksheets. 
-    - In some cases, topics were covered on different dates and combinations. You'll have to review 
+- Review those previous semesters' worksheets. In some cases, topics were covered on different dates and combinations. 
 - Review stale branches and unmerged pull requests from previous semesters for possible improvements not reflected in `main`.
 - Review any issues relating to this worksheet's content (note that week numbers may have changed from semester to semester). 
 
@@ -31,6 +23,7 @@ Before you write the worksheet, you must review the past semester's work (refer 
     - There should be a new popup in the same place with `Create Pull Request`
         - Once you have made some changes you can click on that button and open a pull request entitled `[fa22] mentorXX`
         - Please add the `worksheet` label to the PR. 
+        - Add relevant issues to the worksheet under the "Development" field. 
 - Once you have made some changes, you can `make` an individual worksheet by running the following command in the repository's root directory.
 
     `make mentor00`
@@ -63,16 +56,17 @@ Finally, send a message to the reviewers requesting their review and spelling ou
 
 ## Finalization
 - After receiving the review, make any last changes to the worksheet before presentation to the SMs. 
-- Make the worksheets, and place them in your semester's folder in `src`. 
+- Make the worksheets, and place them in your semester's folder in `published`. 
 - Merge the branch into main. 
 - Upload the worksheets to the content Google Drive folder. 
-- DO NOT delete the branch at this point. 
+- You may delete the branch at this point (but I'd recommend waiting a few days).
+- Once the worksheets are printed, you should not continue to change the content. However, fixes to the solutions and metas may be made up until sections end. 
 
 ## Post-section feedback
 - Collect feedback from mentors through a Google form.
     - Write a new issue detailing these fixes. Title the issue "[fa22] mentorxx (TOPIC)" (e.g. "[fa22] mentor03 (Environment Diagrams and Higher Order Functions)"). Add the `worksheet fixes` label. 
     - For each problem you critique, mention the canonical name of the problem (the name of the question file in `topics`). For example: `funky-funcs`. This improves searchability. 
-    - If you have the bandwidth, you can fix particularly egregious problems at this point. However, under no circumstances should you change the final worksheet PDFs in the semester's folder. We're not here to rewrite history. 
+    - If you have the bandwidth, you can fix particularly egregious problems at this point. However, under you should not change the final worksheet PDFs in the semester's folder. We're not here to rewrite history. 
 - Close or merge all pull requests used for the worksheet, and then delete the branch. 
 - Close any issues relating to the worksheet that are no longer relevant. 
 
