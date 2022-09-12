@@ -43,5 +43,5 @@ Here's a copy-pastable markdown template for your review:
 ## Anything else? 
 
 ```
-
+***
 Major Contributors: Gabe Classon
