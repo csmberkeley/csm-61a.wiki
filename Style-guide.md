@@ -174,4 +174,5 @@ A single question may have both kinds of `questionmeta`.
 
     >`fact`, which takes a single argument `n`, is defined below.
 
+***
 Major Contributors: Gabe Classon
