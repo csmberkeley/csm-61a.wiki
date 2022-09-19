@@ -4,6 +4,8 @@ Here you can find everything you need to get started on content for CSM 61A.
 
 A general overview of what each page is for
 
+* **Set-up and Technical Details**
+   * Details the structure of the repository, how to install the software you need, and how to use `make`. 
 * **Style Guide**
    * Universal guidelines and conventions for coding in LaTeX for CSM 61A worksheets
 * **Workflow**
