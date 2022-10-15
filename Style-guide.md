@@ -141,6 +141,10 @@ A single question may have both kinds of `questionmeta`.
 ### Capitalization
 - All titles, subtitles, headings, and subheadings should be in title case: *What Would Python Do?*
 
+### Bold
+- Use bold to emphasize key phrases and vocabulary words the first time they are used on a worksheet. 
+- Due not use bolded body text to create topic headers. In most cases, these kinds of headers look ugly and add nothing to the organization of the worksheet. 
+
 ### Spelling
 - Use American spelling conventions in all cases. 
 - Use *traveled* instead of *travelled*, etc.
