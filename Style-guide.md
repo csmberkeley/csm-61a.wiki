@@ -160,6 +160,7 @@ A single question may have both kinds of `questionmeta`.
 ### Code formatting
 - Code and variable names should be formatted wherever they appear, including in body text and solutions. Do not place unformatted code in solutions. 
 - For problems that involve complex mathematical expressions, math formatting may be used instead of code formatting. 
+- Ensure that code is not excessively indented. When using a `lstlisting` block, the indentation from the .tex file is preserved _exactly_, so `lstlisting` blocks should be as far left as possible, even if this makes your LaTeX look bad. 
 
 ### Dates
 - Use full month names and cardinal numbers for dates. *November 24, 2022* is correct; *Nov. 24th, 2022* is not.
