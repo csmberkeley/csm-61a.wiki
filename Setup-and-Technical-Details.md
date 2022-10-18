@@ -58,5 +58,18 @@ at the top of the `Makefile`:
 Then, you would run `make all` to build all the worksheets in the `RELEASED` variable and all the 
 solutions and metas in the `SOLUTIONS` variable. I don't recommend using this behavior. 
 
+## Troubleshooting
+The most common issues relating to installation are
+- incorrectly installed LaTeX (latex2pdf.exe not in PATH)
+- incorrectly installed `make` (only on Windows)
+
+Google is your best friend here. 
+
+The most common issues when making a worksheet are 
+- the presence of unescaped underscores. Underscores must either be escaped with a backslash (`\_`) or they must appear within a `lstlisting` or `\lstinline` environment. 
+- mismatched environments. Make sure that every environment you open with `\begin` is closed with `\end`, and that these statements appear in the right order. 
+
+You should look at the error message to help determine what the issue is and where it occurs. Unfortunately, the error message is sometimes of dubious assistance. 
+
 ---
 Major Contributors: Gabe Classon
