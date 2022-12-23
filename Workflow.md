@@ -18,7 +18,7 @@ Before you write the worksheet, you must review the past semester's work (refer 
 ## Drafting
 - Create a branch to store the current worksheet's work.
     - In GitHub Desktop: Click on `Current branch` and select `New branch`
-    - Name the branch `fa22/mentorXX` (ex. `fa22/mentor03`). The week number of the worksheet should correspond to the week number of the course when the worksheet is taught. That is, if students see "Week 2" on their worksheet in CSM section, they should also see "Week 2" on the CS 61A website at the same time. 
+    - Name the branch `fa22/mentorXX` (ex. `fa22/mentor03`). The week number of the worksheet should correspond to the week number of the course when the worksheet is taught. That is, if students see "Week 2" on their worksheet in CSM section, they should also see "Week 2" on the CS 61A website at the same time. (Note that this may cause you to skip some week numbers.)
     - There should be a new popup with the button `Publish Branch`, click on that.
     - There should be a new popup in the same place with `Create Pull Request`
         - Once you have made some changes you can click on that button and open a pull request entitled `[fa22] mentorXX`
