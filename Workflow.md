@@ -73,5 +73,8 @@ Finally, send a message to the reviewers requesting their review and spelling ou
 ## End of semester
 Some previous semesters did not maintain this repository as well as they could have. We're going to do a better job of that. At the end of the semester, all pull requests should be closed or merged, and all branches should be deleted. Additionally, all irrelevant issues should be closed. 
 
+## Slides
+Slides should be completed before sections begin each week. You should not need to remake slides each semester. Old semester's slides should be passed down from SCM to SCM. If you do not have access to last semester's slides, ask your coord or the previous SCM. For posterity, here is a read only copy of the slides from Fa22: https://drive.google.com/drive/folders/1MzeVa401H6jwoX6FWaLkvmL-d_eiTzKy?usp=sharing
+
 ***
 Major Contributors: Aditya Balasubramanian and Gabe Classon
