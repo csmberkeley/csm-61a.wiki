@@ -9,6 +9,10 @@ A good question is
 - Interesting
 
 ## What makes a good worksheet? 
+A good worksheet is
+* Composed of good questions
+* Diverse in the learning goals it covers and the difficulty levels of its problems
+* Not too long
 
 ## Metas
 ### Recommended Timeline
