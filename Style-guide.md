@@ -179,5 +179,8 @@ A single question may have both kinds of `questionmeta`.
 
     >`fact`, which takes a single argument `n`, is defined below.
 
+## Slides
+Slides should use a standard template, which is available [here](https://drive.google.com/drive/folders/1MzeVa401H6jwoX6FWaLkvmL-d_eiTzKy?usp=share_link). 
+
 ***
 Major Contributors: Gabe Classon
