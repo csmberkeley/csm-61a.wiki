@@ -1,15 +1,17 @@
-## How to use this Wiki
+A guide for how to be a CSM 61A SCM. 
+
+## How to Use this Wiki
 This Wiki is supposed to be a substantially complete reference of everything you need to know to run the content team from a technical standpoint. It is a work in progress, and should be updated regularly to reflect the current practices. However, past practices may also be maintained in the repository so that future semesters may benefits from the knowledge of past failures. 
 
 To learn how to run the content team, you should read this entire Wiki, starting with this page. It's long, but it's not that long. You should also update this Wiki during the semester because there will surely be some things that are out of date. 
 
 ## How to use this Repository
-This repository contains everything needed to make worksheets for CS 61A. It contains 
+This repository contains everything needed to make worksheets for CS 61A. 
 
 Please keep the repository well. At the end of the semester, all irrelevant branches should be deleted, and all irrelevant issues and pull requests should be closed.
 
 ## Your Job
-The SCMs are chiefly responsible for creating all worksheets for the course. The coords 
+The SCMs are chiefly responsible for creating all worksheets for the course. They are also responsible for spearheading all other content related initiatives, such as slides and guides. 
 
 ## Coord Relations
 
