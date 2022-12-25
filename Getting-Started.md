@@ -33,16 +33,35 @@ If you do not have experience with the content team, you would also ideally meet
 You should be in regular correspondence with the CS 61A course staff content team. You should set up a meeting with the CS 61A content TA before the beginning of the semester to discuss the content calendar and what should be covered when. At that meeting, you should also create some way (group chat/slack/etc.) of keeping in touch with the course staff content team throughout the semester. Ideally, at least one of the SCMs would be on course staff and on course staff's content team to make this process smoother. 
 
 Occasionally, course staff will change content plans mid-way through the semester. Sometimes, you may also have questions about whether the questions you plan to use on the worksheet are identical or similar to those used on the homeworks/labs/discussions. Therefore, you will have to check in with the course staff content team throughout the semester.  
+
+# Onboarding Responsibilities and Timeline
  
 ## Content Calendar and Workflow
 An internal combustion engine is an incredible machine. Hundreds of parts work together in synchrony. Each turn of the engine provides the momentum necessary to kickstart the next turn and the next, in a cyclic, periodic process that harnesses incredible power. But as anyone who has tried to start a gas lawn mower knows, getting the engine turning in the first place is the hardest part. 
 
 The content team's workflow is similar. Many members of our team must come together to work in a cyclical and periodic process that can produce great things. The greatest challenge of the semester is setting the workflow in motion at the beginning of the semester when CMs are new. 
 
-The exact workflow is detailed elsewhere in this Wiki, but just know that it is three weeks long: one week for writing the worksheet, one week for review/buffer, and one week during which the worksheet is being taught in section. Worksheets are named for the week where they are being taught; therefore, mentor02 is the worksheet that is taught during the second week in the semester. Because of this timeline,   you must begin work on the worksheet two weeks before the beginning of the worksheet's deployment. The portion where you do 95% of your work is the first week. 
+The exact workflow for a single worksheet is detailed elsewhere in this Wiki, but just know that it consists of three weeklong stages: 
+- Writing: the worksheet content is created. 
+- Review/buffer: the worksheet is sent to reviewers for review. Their feedback is considered, and the worksheet is revised. The worksheet is presented at the SM-coord meeting. 
+- Deployment: the worksheet is taught to mentors. 
+
+Worksheets are named for the week where they are deployed; therefore, mentor02 is the worksheet that is taught during the second week in the semester. Because of this timeline, you must begin work on the worksheet two weeks before the beginning of the worksheet's deployment. Here is a visualization of how that workflow shapes up: 
 
 ![image](https://user-images.githubusercontent.com/54076045/209459887-ecb9163f-b871-4760-8de0-c108fb1af8b1.png)
+(Note that mentorXX is always deployed during week XX? That's no coincidence.)
 
+Because one worksheet is deployed each week, the weeks layer together so that you have one worksheet in each of the three stages each week. (Students who have taken CS 61C will recognize this as "pipelining".)
+
+Now, there are a few things to note with this schedule. 
+
+First, weeks 2 and 3 are "one-time section" weeks. These are one-off demo sections. 
+
+![image](https://user-images.githubusercontent.com/54076045/209460565-fd99eff1-0d94-4954-b734-a1714c395489.png)
+
+
+First, CM onboarding takes some time. Typically CMs would be interviewed during week 2, accepted/onboarded during week 3, and begin work during week 4. That means the first worksheet where you will have CMs is mentor06. 
+First, worksheet review may not be up and running at the beginning of the semester. Therefore, you will just have to take extra care.
 The schedule for Fall 2022 looked something like this: 
 
 ![image](https://user-images.githubusercontent.com/54076045/209459900-88855b34-625b-41fd-b8c6-ea5b74b4d13f.png)
