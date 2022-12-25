@@ -20,6 +20,8 @@ All SMs, including SCMs, are required to
 
 Additionally, you will be responsible for reviewing CM applications, conducting CM interviews, and hiring and onboarding CMs at the beginning of the semester. 
 
+Ideally, you will be available on Slack/Ed to answer any questions mentors/students have about the worksheet. 
+
 ## Coord Relations
 The coords have ultimate authority for everything the course does, including what is in the worksheets distributed to mentors. In practice, the SCMs are almost entirely responsible for worksheet creation. Everything from what gets covered when to the specific verbiage to use in problems is your responsibility to create. You, of course, may ask the coords for help whenever you need it, but the coord role is not a technical one, and they may not be able to help you with questions of how the repository works. You should always consult this wiki first.
 
@@ -35,10 +37,52 @@ Occasionally, course staff will change content plans mid-way through the semeste
 ## Content Calendar and Workflow
 An internal combustion engine is an incredible machine. Hundreds of parts work together in synchrony. Each turn of the engine provides the momentum necessary to kickstart the next turn and the next, in a cyclic, periodic process that harnesses incredible power. But as anyone who has tried to start a gas lawn mower knows, getting the engine turning in the first place is the hardest part. 
 
-The content team's workflow is similar. Many members of our team must come together to work in a cyclical and periodic process (T = 1 week) that can produce great things. (That workflow is detailed elsewhere in this Wiki.) The greatest challenge of the semester is setting the workflow in motion at the beginning of the semester when CMs are new. 
+The content team's workflow is similar. Many members of our team must come together to work in a cyclical and periodic process that can produce great things. The greatest challenge of the semester is setting the workflow in motion at the beginning of the semester when CMs are new. 
 
-In fall 2022, the schedule looked something like this: 
+The exact workflow is detailed elsewhere in this Wiki, but just know that it is three weeks long: one week for writing the worksheet, one week for review/buffer, and one week during which the worksheet is being taught in section. Worksheets are named for the week where they are being taught; therefore, mentor02 is the worksheet that is taught during the second week in the semester. Because of this timeline,   you must begin work on the worksheet two weeks before the beginning of the worksheet's deployment. The portion where you do 95% of your work is the first week. 
 
+I
+
+The schedule for Fall 2022 looked something like this: 
+
+Before semester: 
+- SCMs meet with coords to iron out details.
+
+Week 1: 
+- There is no mentor01. 
+- Work begins on mentor02. 
+
+Week 2
+- JM/CM interviews take place
+- mentor02 is written and finalized. Content is not reviewed.
+- First week of one-time sections start
+- Work begins on mentor03. 
+- mentor03 is written and finalized. Content is not reviewed. 
+
+Week 3
+- Work begins on mentor04 
+- mentor04 is written and finalized. Content is not reviewed. 
+- JM/CM acceptances are sent out.
+- Work begins on mentor05
+- JMS/CMs are onboarded. (CM onboarding meeting)
+- Second week of one-time sections.
+- mentor05 is written and sent to content reviewers. 
+
+Week 4
+- mentor05 is received from content reviewers and is finalized. mentor05 is presented at the SM-coord meeting. 
+- Work begins on mentor06 with CMs. 
+- First week of regular sections.
+- mentor06 is written and sent to content reviewers.  
+
+Week 5
+- mentor06 is received from content reviewers and is finalized. mentor06 is presented at the SM-coord meeting. 
+- Work begins on mentor07 with CMs. 
+- Sections take place.
+- mentor07 is written and sent to content reviewers. 
+
+The rest of the weeks continue in a similar fashion. This schedule will be different every semester, and the exact details should be ironed out in your pre-semester meeting with the coords. 
+
+The great challenge with the content team is that the content creation cycle is three weeks long: one week of writing, one week of buffer, and one week of deployment. Since CMs are onboarded in week 3, this means that the first worksheet they are able to work on is mentor06. So mentor02, mentor03, mentor04, and mentor05 must be made entirely by the SCMs, and the earlier worksheets may not even be subject to review. Additionally, if you do not get started before the semester, there will be a period where you are writing several worksheets simultaneously (see week 3 above). To prevent this from happening, you should begin working on the first worksheet, mentor02, before the semester even starts. Ideally, you would begin working on it in week -1, which is two weeks before the semester starts. That way, you can begin working on mentor03
 
 ***
 Major contributors: Gabe Classon
