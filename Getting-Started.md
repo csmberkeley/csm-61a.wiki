@@ -41,9 +41,12 @@ The content team's workflow is similar. Many members of our team must come toget
 
 The exact workflow is detailed elsewhere in this Wiki, but just know that it is three weeks long: one week for writing the worksheet, one week for review/buffer, and one week during which the worksheet is being taught in section. Worksheets are named for the week where they are being taught; therefore, mentor02 is the worksheet that is taught during the second week in the semester. Because of this timeline,   you must begin work on the worksheet two weeks before the beginning of the worksheet's deployment. The portion where you do 95% of your work is the first week. 
 
-I
+![image](https://user-images.githubusercontent.com/54076045/209459887-ecb9163f-b871-4760-8de0-c108fb1af8b1.png)
 
 The schedule for Fall 2022 looked something like this: 
+
+![image](https://user-images.githubusercontent.com/54076045/209459900-88855b34-625b-41fd-b8c6-ea5b74b4d13f.png)
+
 
 Before semester: 
 - SCMs meet with coords to iron out details.
