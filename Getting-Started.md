@@ -34,7 +34,8 @@ You should be in regular correspondence with the CS 61A course staff content tea
 
 Occasionally, course staff will change content plans mid-way through the semester. Sometimes, you may also have questions about whether the questions you plan to use on the worksheet are identical or similar to those used on the homeworks/labs/discussions. Therefore, you will have to check in with the course staff content team throughout the semester.  
 
-# Onboarding Responsibilities and Timeline
+## Recruitment Calendar
+The busiest time for an S(C)M is the beginning of the semester. 
  
 ## Content Calendar and Workflow
 An internal combustion engine is an incredible machine. Hundreds of parts work together in synchrony. Each turn of the engine provides the momentum necessary to kickstart the next turn and the next, in a cyclic, periodic process that harnesses incredible power. But as anyone who has tried to start a gas lawn mower knows, getting the engine turning in the first place is the hardest part. 
