@@ -1,5 +1,18 @@
+## Overview
+The lifespan of a worksheet consists of three weeklong stages: 
+- Writing: the worksheet content is created. This is where 90% of your work is done. 
+- Review/buffer: the worksheet is sent to reviewers for review. Their feedback is considered, and the worksheet is revised. The worksheet is presented at the SM-coord meeting. 
+- Deployment: the worksheet is taught to mentors. 
+
+Worksheets are named for the week where they are deployed; therefore, mentor02 is the worksheet that is taught during the second week in the semester. Because of this timeline, you must begin work on the worksheet two weeks before the beginning of the worksheet's deployment. **That means that if sections begin during week 2, you must begin writing the worksheet during week 0 (the week before the semester begins).** Here is a visualization of how that workflow shapes up in that case: 
+
+![image](https://user-images.githubusercontent.com/54076045/209459887-ecb9163f-b871-4760-8de0-c108fb1af8b1.png)
+(Note that mentorXX is always deployed during week XX? That's no coincidence.)
+
+Because one worksheet is deployed each week, the weeks layer together so that you have one worksheet in each of the three stages each week. (Students who have taken CS 61C will recognize this as "pipelining".)
+
 ## Calendar
-The lifetime of a CSM worksheet is two weeks long:
+Concretely, the workflow cycle for producing mentorN will consist of the following steps: 
 - Week `n - 2` Monday: Worksheet draft is started.
 - Week `n - 2` Friday: Worksheet draft is finalized and is presented to reviewers for review.
 - Week `n - 1` Sunday (end of day): Worksheet review is due from the reviewers. 
