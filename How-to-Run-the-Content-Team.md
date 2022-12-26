@@ -35,7 +35,20 @@ You should be in regular correspondence with the CS 61A course staff content tea
 Occasionally, course staff will change content plans mid-way through the semester. Sometimes, you may also have questions about whether the questions you plan to use on the worksheet are identical or similar to those used on the homeworks/labs/discussions. Therefore, you will have to check in with the course staff content team throughout the semester.  
 
 ## Recruitment Calendar
-The busiest time for an S(C)M is the beginning of the semester. 
+The busiest time for an S(C)M is the beginning of the semester, which is when various recruitment related tasks take place. You will be responsible for helping in JM/CM/AM interviews and deliberations. In spring 2023, the recruitment calendar for SCMs looked like the following: 
+
+- Week 0 (end): CM written application review
+- Week 1: JM/CM interviews
+- Week 1 (end): CM deliberations
+- Week 2 (beginning): JM deliberations
+- Week 2: JM onboarding
+- Week 2: CM training (run completely by SCMs)
+- Week 3: content mentors begin working. 
+- Week 4: JMs begin regular sections. 
+
+Because JMs begin teaching in week 4, weeks 2 and 3 are "one-time" sections weeks run by SMs (not SCMs). There are no sections of any kind during week 1. 
+
+The recruitment calendar is subject to change each semester; check-in with the coords about their plans in this regard. 
  
 ## Content Calendar and Workflow
 An internal combustion engine is an incredible machine. Hundreds of parts work together in synchrony. Each turn of the engine provides the momentum necessary to kickstart the next turn and the next, in a cyclic, periodic process that harnesses incredible power. But as anyone who has tried to start a gas lawn mower knows, getting the engine turning in the first place is the hardest part. 
@@ -47,25 +60,26 @@ The exact workflow for a single worksheet is detailed elsewhere in this Wiki, bu
 - Review/buffer: the worksheet is sent to reviewers for review. Their feedback is considered, and the worksheet is revised. The worksheet is presented at the SM-coord meeting. 
 - Deployment: the worksheet is taught to mentors. 
 
-Worksheets are named for the week where they are deployed; therefore, mentor02 is the worksheet that is taught during the second week in the semester. Because of this timeline, you must begin work on the worksheet two weeks before the beginning of the worksheet's deployment. Here is a visualization of how that workflow shapes up: 
+Worksheets are named for the week where they are deployed; therefore, mentor02 is the worksheet that is taught during the second week in the semester. Because of this timeline, you must begin work on the worksheet two weeks before the beginning of the worksheet's deployment. **That means that if sections begin during week 2, you must begin writing the worksheet during week 0 (the week before the semester begins).** Here is a visualization of how that workflow shapes up in that case: 
 
 ![image](https://user-images.githubusercontent.com/54076045/209459887-ecb9163f-b871-4760-8de0-c108fb1af8b1.png)
 (Note that mentorXX is always deployed during week XX? That's no coincidence.)
 
 Because one worksheet is deployed each week, the weeks layer together so that you have one worksheet in each of the three stages each week. (Students who have taken CS 61C will recognize this as "pipelining".)
 
-Now, there are a few things to note with this schedule. 
+Now, let's think about how that schedule shapes up with mentor recruitment. In spring 2023, CMs started work on the worksheets during week 3. Therefore, the first worksheet they could write was mentor05. mentor02, mentor03, and mentor04 therefore all had to be written completely by the SCMs. Additionally, it may take some time for worksheet review to come into full swing, in which case the worksheets will not be subject to external review, and you will just have to be careful that you are not introducing too many errors. 
 
-First, weeks 2 and 3 are "one-time section" weeks. These are one-off demo sections. 
+Again, all of this may be different for your semester. After talking to the coords, you should be able to answer the following questions:
+- When will sections start? Given the structure of our workflow, when does work then need to begin on the first worksheet? 
+- When will CMs be onboarded? How many worksheets will the SCMs have to create by themselves? 
+- When will worksheet reviewers be able to start working? Which worksheets will they be able to review? 
 
-![image](https://user-images.githubusercontent.com/54076045/209460565-fd99eff1-0d94-4954-b734-a1714c395489.png)
+Now, for a cautionary tale: **do not start the content workflow late**. In fall 2022, our first worksheet was needed for week 2, and we started work on it days before it was needed. Here's what our first weeks looked like: ![image](https://user-images.githubusercontent.com/54076045/209459900-88855b34-625b-41fd-b8c6-ea5b74b4d13f.png)
 
+As you can see, we spent weeks 2 and 3 working on double time to try to catch up. These weeks were also very busy for recruitment reasons. This was not fun to deal with. 
 
-First, CM onboarding takes some time. Typically CMs would be interviewed during week 2, accepted/onboarded during week 3, and begin work during week 4. That means the first worksheet where you will have CMs is mentor06. 
-First, worksheet review may not be up and running at the beginning of the semester. Therefore, you will just have to take extra care.
-The schedule for Fall 2022 looked something like this: 
+Don't think that because you don't have to 
 
-![image](https://user-images.githubusercontent.com/54076045/209459900-88855b34-625b-41fd-b8c6-ea5b74b4d13f.png)
 
 
 Before semester: 
