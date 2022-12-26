@@ -1,4 +1,4 @@
-This guide will tell you how to be a CSM 61A SCM. 
+This guide will tell you how to be a CSM 61A SCM. It is not required reading for CMs and other contributors to the repository. 
 
 ## How to Use this Wiki
 This Wiki is supposed to be a substantially complete reference of everything you need to know to run the content team from a technical standpoint. It is a work in progress, and should be updated regularly to reflect the current practices. However, past practices may also be maintained in the repository so that future semesters may benefits from the knowledge of past failures. 
@@ -56,7 +56,7 @@ An internal combustion engine is an incredible machine. Hundreds of parts work t
 The content team's workflow is similar. Many members of our team must come together to work in a cyclical and periodic process that can produce great things. The greatest challenge of the semester is setting the workflow in motion at the beginning of the semester when CMs are new. 
 
 The exact workflow for a single worksheet is detailed elsewhere in this Wiki, but just know that it consists of three weeklong stages: 
-- Writing: the worksheet content is created. 
+- Writing: the worksheet content is created. This is where 90% of your work is done. 
 - Review/buffer: the worksheet is sent to reviewers for review. Their feedback is considered, and the worksheet is revised. The worksheet is presented at the SM-coord meeting. 
 - Deployment: the worksheet is taught to mentors. 
 
@@ -76,50 +76,7 @@ Again, all of this may be different for your semester. After talking to the coor
 
 Now, for a cautionary tale: **do not start the content workflow late**. In fall 2022, our first worksheet was needed for week 2, and we started work on it days before it was needed. Here's what our first weeks looked like: ![image](https://user-images.githubusercontent.com/54076045/209459900-88855b34-625b-41fd-b8c6-ea5b74b4d13f.png)
 
-As you can see, we spent weeks 2 and 3 working on double time to try to catch up. These weeks were also very busy for recruitment reasons. This was not fun to deal with. 
-
-Don't think that because you don't have to 
-
-
-
-Before semester: 
-- SCMs meet with coords to iron out details.
-
-Week 1: 
-- There is no mentor01. 
-- Work begins on mentor02. 
-
-Week 2
-- JM/CM interviews take place
-- mentor02 is written and finalized. Content is not reviewed.
-- First week of one-time sections start
-- Work begins on mentor03. 
-- mentor03 is written and finalized. Content is not reviewed. 
-
-Week 3
-- Work begins on mentor04 
-- mentor04 is written and finalized. Content is not reviewed. 
-- JM/CM acceptances are sent out.
-- Work begins on mentor05
-- JMS/CMs are onboarded. (CM onboarding meeting)
-- Second week of one-time sections.
-- mentor05 is written and sent to content reviewers. 
-
-Week 4
-- mentor05 is received from content reviewers and is finalized. mentor05 is presented at the SM-coord meeting. 
-- Work begins on mentor06 with CMs. 
-- First week of regular sections.
-- mentor06 is written and sent to content reviewers.  
-
-Week 5
-- mentor06 is received from content reviewers and is finalized. mentor06 is presented at the SM-coord meeting. 
-- Work begins on mentor07 with CMs. 
-- Sections take place.
-- mentor07 is written and sent to content reviewers. 
-
-The rest of the weeks continue in a similar fashion. This schedule will be different every semester, and the exact details should be ironed out in your pre-semester meeting with the coords. 
-
-The great challenge with the content team is that the content creation cycle is three weeks long: one week of writing, one week of buffer, and one week of deployment. Since CMs are onboarded in week 3, this means that the first worksheet they are able to work on is mentor06. So mentor02, mentor03, mentor04, and mentor05 must be made entirely by the SCMs, and the earlier worksheets may not even be subject to review. Additionally, if you do not get started before the semester, there will be a period where you are writing several worksheets simultaneously (see week 3 above). To prevent this from happening, you should begin working on the first worksheet, mentor02, before the semester even starts. Ideally, you would begin working on it in week -1, which is two weeks before the semester starts. That way, you can begin working on mentor03
+As you can see, we spent weeks 2 and 3 working on double time to try to catch up. These weeks were also very busy for recruitment reasons. This was not fun to deal with. Don't think that because you don't have to have the first two worksheets reviewed that you can afford to shorten the first few cycles of the workflow. A moment's thought will show that this will still result in you doubling up on writing, which is not good. 
 
 ***
 Major contributors: Gabe Classon
