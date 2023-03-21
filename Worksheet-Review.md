@@ -43,5 +43,33 @@ Here's a copy-pastable markdown template for your review:
 ## Anything else? 
 
 ```
+
+## What makes a good worksheet problem? 
+- Targets misconceptions
+    - Example: environment diagram with parent frame of lambda
+    - Put blanks in place where students may mess up
+- Combines topics and targets similar patterns
+    - **Note:** even though problems may be similar, each should have a unique twist or gimmick that appreciably distinguishes it from the other
+- Good balance of withholding and disseminating clues to solve the problem
+    - Skeleton code design is a key aspect
+    - Problem description should give clear instructions
+        - Confusing language, unnecessarily wordy descriptions, etc. can further convolute the problem and distract from crucial hints
+- Good balance of difficulty and continuity
+    - Multi-part problems can help streamline thoughts in an organized way
+        - Balance difficulty between parts
+            - Example: part B is significantly harder than parts A and C, but most students can solve parts A and C without too much trouble
+        - Maintain a continuity between parts
+            - Example: part A and part B are independent, but part C allows students to use both parts A and B
+    - Factors that affect problem difficulty
+        - Conceptual complexity: combining concepts within a problem
+            - Example: a recursive generator problem is conceptually more complex than most plain recursion problems
+            - **Note:** be wary of combining too many concepts, or concepts that are not closely related
+        - Explanatory complexity: challenges with introducing the problem and/or describing technical language
+            - Example: a problem that requires a lengthy description and introduces lots of technical vocabulary is generally harder than one that has a short, crisp description and utilizes no new technical definitions
+        - Code complexity: challenges with implementing the problem
+            - A longer skeleton, or a skeleton with less blanks, provides less structure for the student to gather information from
+            - **Note:** be mindful to consider leaving out crucial information from the skeleton versus more trivial information
+                - Example: you may as well put "return ____________" instead of a blank line for a base case, since the student doesn't gain much  information from having the word "return" as a given
+
 ***
 Major Contributors: Gabe Classon
