@@ -111,6 +111,7 @@ A single question may have both kinds of `questionmeta`.
     Do not use `\\` and `\\\\` for paragraph spacing. `\\` produces a paragraph break that is too small, and `\\\\` produces one that is too big. 
 - To insert a line break without the additional space of a paragraph break, use `\\`.
 - `solution`, `lstlisting`, and `blocksection` all have automatic vertical spacing; it should not be necessary to add additional spacing. 
+- By default, `solution` and `meta` result in no vertical spacing in the regular worksheet; you can add spacing in the regular worksheet (for workspace, for example) by putting a value in square brackets after. 
 
 ### `meta` and `questionmeta`
 - `questionmeta` should always be placed within a `questions` environment. 
