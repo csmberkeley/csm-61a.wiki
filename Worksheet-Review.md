@@ -71,5 +71,10 @@ Here's a copy-pastable markdown template for your review:
             - **Note:** be mindful to consider leaving out crucial information from the skeleton versus more trivial information
                 - Example: you may as well put "return ____________" instead of a blank line for a base case, since the student doesn't gain much  information from having the word "return" as a given
 
+```
+
+## Content Feedback Form
+Please fill this form up at the end after you are done reviewing content so that we can make this process of reviewing content more streamlined: https://docs.google.com/forms/d/e/1FAIpQLScibntu21Yq0c9EJ8RaR7ZkskGGx7Q9ayI2YTKMJpt2cZn45Q/viewform?usp=sharing.
+
 ***
-Major Contributors: Gabe Classon
+Major Contributors: Gabe Classon & Rajoshi Basu
